@@ -1,6 +1,6 @@
 # Machine Learning & Data Science Internship
 
-This repository contains my work and practical implementations as part of the **Machine Learning & Data Science Internship at Datathon**.
+
 
 Throughout this internship, I am exploring and applying various concepts of Data Science and Machine Learning, including data preprocessing, exploratory data analysis, feature engineering, model development, and evaluation.
 
